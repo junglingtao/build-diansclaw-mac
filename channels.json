@@ -1,0 +1,31 @@
+{
+  "telegram": {
+    "enabled": false,
+    "token": "",
+    "allowFrom": [],
+    "proxy": null,
+    "replyToMessage": false
+  },
+  "qq": {
+    "enabled": false,
+    "appId": "",
+    "secret": "",
+    "allowFrom": []
+  },
+  "onebot": {
+    "enabled": false,
+    "wsUrl": "ws://127.0.0.1:3001",
+    "allowFrom": [
+      "*"
+    ],
+    "requireMention": true
+  },
+  "diansclaw": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8899,
+    "allowFrom": [
+      "*"
+    ]
+  }
+}

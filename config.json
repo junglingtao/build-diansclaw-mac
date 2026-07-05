@@ -1,0 +1,21 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "./workspace",
+      "templateLocale": "cn",
+      "model": "deepseek-v4-pro",
+      "maxTokens": 32768,
+      "temperature": 0.1,
+      "maxToolIterations": 40,
+      "memoryWindow": 100,
+      "cacheFirstHistory": true,
+      "reasoningEffort": "medium"
+    }
+  },
+  "gateway": {
+    "heartbeat": {
+      "enabled": true,
+      "intervalS": 1800
+    }
+  }
+}

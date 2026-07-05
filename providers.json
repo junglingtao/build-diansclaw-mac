@@ -1,0 +1,14 @@
+{
+  "openai": {
+    "apiKey": "sk-your-api-key-here",
+    "apiBase": "https://api.openai.com/v1",
+    "extraHeaders": {},
+    "recommendedModels": [
+      "gpt-5.4",
+      "deepseek-v4-pro",
+      "kimi-k2.6"
+    ]
+  },
+  "presets": {},
+  "activePreset": ""
+}

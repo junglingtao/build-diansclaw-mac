@@ -1,0 +1,27 @@
+{
+  "web": {
+    "proxy": null,
+    "headless": false,
+    "chromeExecutablePath": null,
+    "userDataDir": "./browser_data",
+    "search": {
+      "maxResults": 10,
+      "engines": {
+        "baidu": true,
+        "google": true,
+        "bing": true,
+        "duckduckgo": true
+      }
+    }
+  },
+  "exec": {
+    "timeout": 30,
+    "pathAppend": "",
+    "profileFiles": [
+      ".profile"
+    ],
+    "profileCommands": []
+  },
+  "restrictToWorkspace": false,
+  "mcpServers": {}
+}
